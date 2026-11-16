@@ -1,0 +1,15 @@
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\bin\Debug\net10.0\String-Array Methods.exe
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\bin\Debug\net10.0\String-Array Methods.deps.json
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\bin\Debug\net10.0\String-Array Methods.runtimeconfig.json
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\bin\Debug\net10.0\String-Array Methods.dll
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\bin\Debug\net10.0\String-Array Methods.pdb
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-Array Methods.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-Array Methods.AssemblyInfoInputs.cache
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-Array Methods.AssemblyInfo.cs
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-Array Methods.csproj.CoreCompileInputs.cache
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-Array Methods.dll
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\refint\String-Array Methods.dll
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-Array Methods.pdb
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-Array Methods.genruntimeconfig.cache
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\ref\String-Array Methods.dll
+C:\Users\jaygu\Desktop\String-Array Methods\String-Array Methods\obj\Debug\net10.0\String-A.B04E2CEF.Up2Date
